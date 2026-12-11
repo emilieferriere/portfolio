@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body id="haut">
+       <header>
+            <p><a href="index.html">Emilie FERRIERE</a></p>
+            <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="intro">
+                <h1>Contact</h1>
+                <p>Une proposition d'alternance ? Une question sur un projet ? 
+                    N'hésitez pas à me contacter, je réponds sous 48h.</p>
+            </section>
+            <section id="coordonnees">
+                <h2>Coordonnées</h2>
+                <address>
+                    <p>Saint-Victor-la-Coste</p>
+                    <p><a href="mailto:emilie.ferriere@gmail.com">emilie.ferriere@gmail.com</a></p>
+                    <p><a href="tel:+33600000000"></a>07.82.28.27.42</p>
+                    <p><a href="https://www.linkedin.com/in/emilie-ferriere-a70616450/" target="_blank"><em>Mon profil LinkedIn</em></a></p>
+                </address>
+            </section>
+            <section id="formulaire">
+                <h2>Formulaire de contact</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Vos coordonnées</legend>
+                        <br>
+                        <label for="identite">Nom Prénom</label>
+                        <input type="text" id="identite" name="identite" required>
+                        <br><br>
+                        <label for="mail">Adresse e-mail</label>
+                        <input type="email" id="mail" name="mail" 
+                               placeholder="leamartin@exemple.com" required>
+                        <br><br>
+                        <label for="entreprise">Entreprise (facultatif)</label>
+                        <input type="text" id="entreprise" name="entreprise">
+                        <br><br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Votre message</legend>
+                        <br>
+                        <label for="liste">Motif</label>
+                        <select id="liste" name="liste">
+                            <option value="">-- Choisissez un motif --</option>
+                            <option value="stage">Proposition de stage</option>
+                            <option value="alternance">Proposition d'alternance</option>
+                            <option value="projet">Question sur un projet</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        <br><br>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                        <br><br>
+                    </fieldset>
+                    <input type="checkbox" id="choice">
+                    <label for="choice">J'accepte que mes informations soient utilisées pour me recontacter</label>
+                    <br><br>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+            En formation à
+            <a href="https://www.coda.school/" target="_blank">
+                <img src="images/logo-coda.png" alt="CODA, École supérieure d'Informatique">
+            </a>
+            </p>
+            <ul>
+                <li><a href="https://github.com/" target="_blank">Mon profil GitHub</a></li>
+                <li><a href="https://www.linkedin.com/" target="_blank">Mon profil LinkedIn</a></li>
+                <li><a href="docs/cv-lea-martin.pdf" target="_blank">Télécharger mon CV</a></li>
+            </ul>
+            <p>&copy; 2026 Emilie FERRIERE</p>
+            <a href="#haut">Retour en haut</a>
+        </footer>
+
+    </body>
+
+</html>
